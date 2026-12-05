@@ -1,5 +1,6 @@
 #Receita do bolo de chocolate
 
+<<<<<<< Updated upstream
 ### Receita
 
 #### passo 1
@@ -7,3 +8,6 @@
 #### passo 2 
 
 ##### passo4
+=======
+### Receita
+>>>>>>> Stashed changes
